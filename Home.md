@@ -1,2 +1,40 @@
 ``atlas setup --clusterName myAtlasClusterEDU --provider AWS --currentIp --skipSampleData --username myAtlasDBUser --password myatlas-001 | tee atlas_cluster_details.txt``
 
+The setup process will leave you connected in mongosh to your cluster. Click the Check button to continue to the next lab.
+
+mongosh -u myAtlasDBUser -p myatlas-001 mongodb+srv://myatlasclusteredu.ogyr1ni.mongodb.ne
+
+atlas clusters loadSampleData myAtlasClusterEDU
+
+Mongodb datatypes:
+json datatypes:
+* string
+* object
+* array
+* boolean
+* null
+
+bson datatypes
+dates
+numbers
+object id(primary key)
+
+every doc requires _id field which is the primary key
+mongodb will auto add it, if its not included in the insert
+
+document can contain different fields
+fields may contain differnt types
+
+documents displayed in json but stored as bson
+
+optional validatin 
+
+_id is a required field in every MongoDB document, but it's not a data type. If an inserted document does not include an _id field, MongoDB will automatically create the _id field and populate it with a value of type ObjectId.
+
+
+
+
+
+
+
+
