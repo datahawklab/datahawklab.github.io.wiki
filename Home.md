@@ -37,6 +37,9 @@ _id is a required field in every MongoDB document, but it's not a data type. If 
 * one-to-many
 * Many-to-many
 
+**Ways to model relationships**
+* Embedding
+* Referencing
 
 
 
