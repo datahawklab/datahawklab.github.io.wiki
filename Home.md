@@ -41,6 +41,8 @@ _id is a required field in every MongoDB document, but it's not a data type. If 
 * Embedding
 * Referencing
 
+one to many:
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/fdfd5320-5382-4314-8125-b9639bab2fea)
 
 
 
