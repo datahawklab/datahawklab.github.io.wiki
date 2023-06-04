@@ -48,8 +48,19 @@ one to many:
 
 Embedding and Referencing example:
 actor document (cast) is embedded within movie document
-
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/257c93a8-7198-4d0d-a638-0c493a773864)
+
+Modeling exercise:
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/27e1a162-26ad-4155-ae0c-3c7cddf18c15)
+
+right now phone numbers is a 1-1 relationship but should be 1 to many
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/749f349b-bc90-4944-8b55-87eb3240116d)
+
+better design:
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/fab90ccc-65be-4eb8-8ac9-0671e1d35511)
+
+
+
 
 
 
