@@ -59,6 +59,12 @@ right now phone numbers is a 1-1 relationship but should be 1 to many
 better design:   
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/fab90ccc-65be-4eb8-8ac9-0671e1d35511)   
 
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/ddb17d0e-4895-479b-bba8-c3bf1640a978)   
+
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/05aa7888-c6ee-4186-b8b8-cc9030152b24)
+
+
+
 
 
 
