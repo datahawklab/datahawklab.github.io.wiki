@@ -32,7 +32,10 @@ optional validatin
 _id is a required field in every MongoDB document, but it's not a data type. If an inserted document does not include an _id field, MongoDB will automatically create the _id field and populate it with a value of type ObjectId.
 
 
-
+**Mongo db data relationaships:**
+* one-to-one
+* one-to-many
+* Many-to-many
 
 
 
