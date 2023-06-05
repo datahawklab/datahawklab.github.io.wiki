@@ -16,6 +16,16 @@ Insert Many:
 ack of the inserted documents:   
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/dd69632e-27e1-4236-9a6b-5144d7a50942)
 
+sample_analytics.accounts.insertOne({
+  "account_id": 111333,
+  "limit": 12000,
+  "products": [
+    "Commodity",
+    "Brokerage"
+    ],
+  "last_updated": new Date()
+})
+
 **Insert a Single Document**   
 Use insertOne() to insert a document into a collection. Within the parentheses of insertOne(), include an object that contains the document data. Here's an example:
 
