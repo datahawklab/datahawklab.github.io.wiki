@@ -78,6 +78,7 @@ issue:
 
 # Reference
 when we store data in different collections we use references to join them
+References save the _id field of one document in another document as a link between the two.
 
 references example:   
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/e610db2c-3e4c-409b-8ff7-f44d7f7d47c5)   
