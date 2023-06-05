@@ -79,8 +79,8 @@ issue:
 # Reference
 when we store data in different collections we use references to join them
 
-references example:
-![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/e610db2c-3e4c-409b-8ff7-f44d7f7d47c5)
+references example:   
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/e610db2c-3e4c-409b-8ff7-f44d7f7d47c5)   
 
 
 
