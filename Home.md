@@ -83,7 +83,30 @@ References save the _id field of one document in another document as a link betw
 references example:   
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/e610db2c-3e4c-409b-8ff7-f44d7f7d47c5)   
 
-![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/32ad7649-97b2-4fec-9a2b-41d04fe10375)
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/32ad7649-97b2-4fec-9a2b-41d04fe10375)   
+
+# scaling a data model
+* we want to avoid documents that are unbounded (grow infinitely)
+
+Example: this document is unbounded, you can have  1 comment or thousands
+* this affects reads as writes    
+* for writes, each write reads the entire document into memory   
+* will be hard to paginate, all comments will have to be read and filtered in the app   
+* may cause storage issue as the doc gets bigger (16mb)   
+
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/aa3fe2ba-365c-4224-977b-6fafcd039513)   
+
+better design:   
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/65301ec7-7f80-4033-ba3b-d71c2f332f0e)   
+
+# Schema anti patterns   
+* massive arrays
+* massive number of collections
+* bloated documents
+* unnecessary indexes
+* queries without indexes
+* data that is accessed together but stored in different collections    
+
 
 
 
