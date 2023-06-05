@@ -82,11 +82,7 @@ when we store data in different collections we use references to join them
 references example:   
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/e610db2c-3e4c-409b-8ff7-f44d7f7d47c5)   
 
-
-
-
-
-![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/26c7f4be-dbd3-4554-832c-6e508cf645e6)
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/32ad7649-97b2-4fec-9a2b-41d04fe10375)
 
 
 
