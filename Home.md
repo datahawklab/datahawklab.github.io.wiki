@@ -63,6 +63,31 @@ better design:
 
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/05aa7888-c6ee-4186-b8b8-cc9030152b24)
 
+# Embedded Documents
+For one to many and many to many relationships
+embedding: 
+* avoids application joins
+* proves better performance for read operations 
+* update related data in a single write operation
+
+issue:
+* can create large documents
+  * large documents need to be read into memory resulting in bad performance
+* continuously adding data without limit creates unbounded documents
+* BSON documents can only be 16MB
+
+# Reference
+when we store data in different collections we use references to join them
+
+references example:
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/e610db2c-3e4c-409b-8ff7-f44d7f7d47c5)
+
+
+
+
+
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/26c7f4be-dbd3-4554-832c-6e508cf645e6)
+
 
 
 
