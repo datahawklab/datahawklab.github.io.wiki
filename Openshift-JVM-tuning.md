@@ -11,3 +11,7 @@ Story 2 - with limits, with or without requests: Teresa gets very ill one day an
 Story 3 - without limits, with requests: Marcus gets very ill and needs extra water one day. He tries to drink the entire bottle but is stopped when only 1 liter remains in the bottle. This is saved for Teresa because she needs 1 liter a day. She drinks her 1 liter. Nothing remains. They both live. This is what happens when you have no CPU limits but you do have requests. All is good.
 
 The above stories are surprisingly precise analogies for why CPU limits are considered harmful.
+
+
+# calculating current memory
+Heap = Total Container Memory - Non-Heap(Direct Memory + Metaspace + Reserved Code Cache + (Thread Stack * Thread Count) - Headroom
