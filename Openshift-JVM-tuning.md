@@ -15,3 +15,18 @@ The above stories are surprisingly precise analogies for why CPU limits are cons
 
 # calculating current memory
 Heap = Total Container Memory - Non-Heap(Direct Memory + Metaspace + Reserved Code Cache + (Thread Stack * Thread Count) - Headroom
+
+# >= 2 physical CPU's and >=2GB of memory impacts GC
+
+<html>
+<body>
+<!--StartFragment-->
+
+Description | Flag | Examples
+-- | -- | --
+Fixed value | -Xmx | -Xmx4g
+Dynamic value | -XX:MaxRAMPercentage | -XX:MaxRAMPercentage=75
+
+<!--EndFragment-->
+</body>
+</html>
