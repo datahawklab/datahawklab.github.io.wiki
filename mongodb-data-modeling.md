@@ -367,3 +367,4 @@ Document this relationship in the code as it requires special handling
 **how to maintain this sum? maybe data can be stale and some application process updates the gross sum**   
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/4c78fea7-a010-4c90-9b08-9601333b5cbc)
 
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/8e0c4c16-46fd-4fea-9ae9-9b5d797b1bd7)
