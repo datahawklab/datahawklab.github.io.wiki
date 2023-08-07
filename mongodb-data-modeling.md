@@ -313,4 +313,8 @@ Better entity diagram:
 
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/fb1cf213-caba-4536-97b3-a052714f85ed)
 
+**one to many exmaple**   
+
+here when i delete or update a store, no need to handle the zip codes since they're kept in the zips collection   
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/0a8deea3-6403-43f1-ac0a-fc14ea083df3)
 
