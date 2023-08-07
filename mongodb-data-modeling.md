@@ -404,4 +404,6 @@ What if i wanted to know the releases between two dates?
 Here we query orders than we do orders per customer   
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/40f5dc7d-652f-4c13-b1da-c059398d3130)
 
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/1fcba275-3ad6-4099-9ac2-51cd5b237889)
+
 
