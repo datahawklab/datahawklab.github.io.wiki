@@ -114,49 +114,25 @@ Index types:
 * compound
 * array
 * TTL Indexes
-   In some cases data should expire automatically. Time to Live (TTL) indexes allow the user to specify a period of time after which the database will 
-   automatically delete the data. A common use of TTL indexes is applications that maintain a rolling window of history (e.g., most recent 100 days) for 
-   user actions such as clickstreams
 
-**Wildcard Indexes** 
-For workloads with many ad-hoc
-query patterns or that handle highly polymorphic
-document structures, wildcard indexes give you a lot of
-extra flexibility. You can define a filter that automatically
-indexes all matching fields, subdocuments, and arrays in
-a collection. As with any index, they also need to be
-stored and maintained, so will add overhead to the
-database. If your application’s query patterns are known
-in advance, then you should use more selective indexes
-on the specific fields accessed by the queries
 
-**Partial Indexes **
-Partial Indexes can be viewed as a
-more flexible evolution of Sparse Indexes, where the
-DBA can specify an expression that will be checked to
-determine whether a document should be included in a
-particular index. e.g. for an "orders" collection, an index
-on state and delivery company might only be needed for
-active orders and so the index could be made
-conditional on {orderState: "active"} – thereby
-reducing the impact to memory, storage, and write
-performance while still optimizing searches over the
-active orders.
+In some cases data should expire automatically. Time to Live (TTL) indexes allow the user to specify a period of time after which the database will 
+automatically delete the data. A common use of TTL indexes is applications that maintain a rolling window of history (e.g., most recent 100 days) for
+user actions such as clickstreams
 
-Hash Indexes. 
-Hash indexes compute a hash of the
-value of a field and index the hashed value. The primary
-use of this index is to enable hash-based sharding, a
-simple and uniform distribution of documents across
+**Wildcard Indexes**   
+For workloads with many ad-hoc query patterns or that handle highly polymorphic document structures, wildcard indexes give you a lot of extra flexibility. You can define a filter that automatically indexes all matching fields, subdocuments, and arrays in a collection. As with any index, they also need to be stored and maintained, so will add overhead to the database. If your application’s query patterns are known in advance, then you should use more selective indexes on the specific fields accessed by the queries
 
-Text Search Indexes. 
-MongoDB provides a specialized
-index for text search that uses advanced,
-language-specific linguistic rules for stemming,
-tokenization and stop words
-shards
+**Partial Indexes **   
+Partial Indexes can be viewed as a more flexible evolution of Sparse Indexes, where the DBA can specify an expression that will be checked to determine whether a document should be included in a particular index. e.g. for an "orders" collection, an index on state and delivery company might only be needed for active orders and so the index could be made conditional on {orderState: "active"} – thereby reducing the impact to memory, storage, and write performance while still optimizing searches over the active orders.
 
-Optimizing Performance
+**Hash Indexes**   
+Hash indexes compute a hash of the value of a field and index the hashed value. The primary use of this index is to enable hash-based sharding, a simple and uniform distribution of documents across
+
+**Text Search Indexes**    
+MongoDB provides a specialized index for text search that uses advanced, language-specific linguistic rules for stemming, tokenization and stop words shards
+
+### Optimizing Performance   
 * MongoDB’s explain() method
 * MongoDB Compass GUI
 * Mongodb query profiler
@@ -166,17 +142,13 @@ with the Performance Advisor which monitors queries that
 took more than 100ms to execute, and automatically
 suggests new indexes to improve performance.
 
+### MongoDB Aggregation Pipeline   
+MongoDB provides the Aggregation Pipeline natively within the database, which delivers similar functionality to the GROUP BY, JOIN, Materialized View, and related SQL features.
 
-# MongoDB Aggregation Pipeline
-MongoDB provides the Aggregation Pipeline natively
-within the database, which delivers similar functionality to
-the GROUP BY, JOIN, Materialized View, and related SQL
-features.
+### MongoDB Charts   
+MongoDB Charts is the quickest and easiest way create and share visualizations of your MongoDB data in real time,
 
-**MongoDB Charts**
-MongoDB Charts is the quickest and easiest way create
-and share visualisations of your MongoDB data in real time,
-
+### Mongodb transactions   
 **Multi-Record ACID Transactional Model**
 Because documents can bring together related data that
 would otherwise be modelled across separate parent-child
@@ -190,20 +162,12 @@ transactions in the 4.0 release and extended them in 4.2
 with Distributed Transactions that operate across
 scaled-out, sharded clusters.
 
-### Consistency
+### Mongodb Consistency
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/7dca938b-e5ea-4dc0-af62-3a5ac98ed598)
 
-MongoDB handles the complexity
-of maintaining multiple copies of data via replication. Read
-and write operations are directed to the primary replica by
-default for strong consistency, but users can choose to
-read from secondary replicas for reduced network latency,
-especially when users are geographically dispersed, or for
-isolating operational and analytical workloads
+MongoDB handles the complexity of maintaining multiple copies of data via replication. Read and write operations are directed to the primary replica by default for strong consistency, but users can choose to read from secondary replicas for reduced network latency, especially when users are geographically dispersed, or for isolating operational and analytical workloads
 
-When reading data from any cluster member, users can
-tune MongoDB’s consistency model to match application
-requirements
+When reading data from any cluster member, users cantune MongoDB’s consistency model to match application requirements
 
 **Foreign Keys**
 
@@ -258,21 +222,5 @@ db.createCollection("orders",
 ```
 
 **On-Demand Materialized Views**
-Using the $merge stage, outputs from aggregation pipeline
-queries can now be merged with existing stored result sets
-whenever you run the pipeline, enabling you to create
-materialized views that are refreshed on-demand. Rather
-than a full stop replacement of the existing collection’s
-content, you can increment and enrich views of your result
-sets as new data is processed by the aggregation pipeline.
-With MongoDB’s Materialized Views you have the flexibility
-to output results to sharded collections – enabling you to
-scale-out your views as data volumes grow. You can also
-write the output to collections in different databases,
-further isolating operational and analytical workloads from
-one another. As the materialized views are stored in a
-regular MongoDB collection, you can apply indexes to each
-view, enabling you to optimize query access patterns, and
-run deeper analysis against them using MongoDB Charts,
-or the BI and Apache Spark connectors.
+Using the $merge stage, outputs from aggregation pipeline queries can now be merged with existing stored result sets whenever you run the pipeline, enabling you to create materialized views that are refreshed on-demand. Rather than a full stop replacement of the existing collection’s content, you can increment and enrich views of your result sets as new data is processed by the aggregation pipeline. With MongoDB’s Materialized Views you have the flexibility to output results to sharded collections – enabling you to scale-out your views as data volumes grow. You can also write the output to collections in different databases further isolating operational and analytical workloads from one another. As the materialized views are stored in a regular MongoDB collection, you can apply indexes to each view, enabling you to optimize query access patterns, and run deeper analysis against them using MongoDB Charts, or the BI and Apache Spark connectors.
 
