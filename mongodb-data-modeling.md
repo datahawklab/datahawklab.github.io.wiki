@@ -71,7 +71,7 @@ _id is a required field in every MongoDB document, but it's not a data type. If 
 }
 ```
 
-### Mongo db data relationaships
+### Mongo db data relationships
 data that is accessed together should be stored together 
 * one-to-one
 * one-to-many
@@ -113,15 +113,10 @@ Index types:
 * unique
 * compound
 * array
-
-**TTL Indexes. **
-In some cases data should expire
-automatically. Time to Live (TTL) indexes allow the user
-to specify a period of time after which the database will
-automatically delete the data. A common use of TTL
-indexes is applications that maintain a rolling window of
-history (e.g., most recent 100 days) for user actions
-such as clickstreams
+* TTL Indexes
+   In some cases data should expire automatically. Time to Live (TTL) indexes allow the user to specify a period of time after which the database will 
+   automatically delete the data. A common use of TTL indexes is applications that maintain a rolling window of history (e.g., most recent 100 days) for 
+   user actions such as clickstreams
 
 **Wildcard Indexes** 
 For workloads with many ad-hoc
