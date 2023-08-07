@@ -19,15 +19,15 @@ mongodb will auto add it, if its not included in the insert
 _id is a required field in every MongoDB document, but it's not a data type. If an inserted document does not include an _id field, MongoDB will automatically create the _id field and populate it with a value of type ObjectId.
 
 
-Mongodb to RDBMS translation:   
+### Mongodb to RDBMS translation:   
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/d1e07104-e064-480f-bc36-a97a0d38d251)
 
-
+### Relational vs mongodb data modeling 
 **example relational data model:**
 
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/df433e94-98d6-4721-a72f-1c2ad3e8c3dc)
 
-Modeling in Mongodb:
+**Modeling in Mongodb:**
 
 ```json
 {
@@ -88,7 +88,7 @@ The combined document size would exceed MongoDB’s
 Typically used when modeling many:many
 relationships
 
-**indexing**
+### Mongodb indexing
 
 By default, MongoDB creates an index on the document’s _id primary key field
 All user-defined indexes are secondary indexes. Indexes
@@ -100,7 +100,7 @@ Index types:
 * compound
 * array
 
-TTL Indexes. 
+**TTL Indexes. **
 In some cases data should expire
 automatically. Time to Live (TTL) indexes allow the user
 to specify a period of time after which the database will
@@ -109,7 +109,7 @@ indexes is applications that maintain a rolling window of
 history (e.g., most recent 100 days) for user actions
 such as clickstreams
 
-• Wildcard Indexes. 
+**Wildcard Indexes** 
 For workloads with many ad-hoc
 query patterns or that handle highly polymorphic
 document structures, wildcard indexes give you a lot of
@@ -121,7 +121,7 @@ database. If your application’s query patterns are known
 in advance, then you should use more selective indexes
 on the specific fields accessed by the queries
 
-Partial Indexes. 
+**Partial Indexes **
 Partial Indexes can be viewed as a
 more flexible evolution of Sparse Indexes, where the
 DBA can specify an expression that will be checked to
@@ -181,7 +181,7 @@ transactions in the 4.0 release and extended them in 4.2
 with Distributed Transactions that operate across
 scaled-out, sharded clusters.
 
-**Consistency:**
+### Consistency
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/7dca938b-e5ea-4dc0-af62-3a5ac98ed598)
 
 MongoDB handles the complexity
