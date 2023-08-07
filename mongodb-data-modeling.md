@@ -307,7 +307,10 @@ Better entity diagram:
 * with 30 reviews being the norm   
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/9b7361ba-29a8-48f1-be3e-2f44a441474c)
 
-### One to many using references   
+## One to Many
+embed on the side of the most queried collection
+
+**One to many using references   **
 * array of references
 * cascade deletes must be handled by application   
 
