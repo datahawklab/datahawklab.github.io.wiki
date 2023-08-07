@@ -293,3 +293,11 @@ more collections
 
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/d7ffcd50-be45-4757-a6cd-dff63bb6beb1)
 
+# Relationships and Cardinality
+a mother and her children
+embed as children should be small amount
+
+a twitter user and his/er followers
+reference as a user may have millions of followers
+
+
