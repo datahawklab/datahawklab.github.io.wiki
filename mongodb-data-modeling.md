@@ -396,3 +396,6 @@ What if i wanted to know the releases between two dates?
 
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/066e9e4f-7dbc-4308-9ea6-4cb7ae880e21)
 
+**Extended reference pattern**   
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/d9d3f33c-0c3a-40fc-9f41-f28427223550)
+
