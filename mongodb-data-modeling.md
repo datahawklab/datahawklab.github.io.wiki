@@ -1,4 +1,5 @@
 documents displayed in json but stored as bson
+a document is like a joined row 
 
 ### Mongodb datatypes
 **json datatypes**
