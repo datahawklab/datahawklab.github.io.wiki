@@ -2,6 +2,8 @@
 * documents displayed in json but stored as bson
 * a document is like a joined row 
 * Documents are like a map or an associative array
+* by default, documents in a collection dont have to have the same schema
+* by default, fields in a document dont have to have the same data type
 
 ### Mongodb datatypes
 **json datatypes**
