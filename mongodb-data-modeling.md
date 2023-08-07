@@ -408,4 +408,14 @@ Here we query orders than we do orders per customer
 
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/f903c7df-2cc9-41db-a726-a4c746675d61)
 
-![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/607b897e-33b4-4795-9629-b266042489d9)
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/607b897e-33b4-4795-9629-b266042489d9)   
+
+**Subset pattern   **
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/8a644bf0-e622-487f-a220-3d1e6e895171)
+
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/c81d0f31-2473-46a6-8e6d-b6b04798e32c)
+
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/a65b65fd-705f-47f6-a0c3-0e0faa80529d)
+
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/f9f561c6-b7f7-4760-8422-b478c64ad542)
+
