@@ -372,4 +372,5 @@ Document this relationship in the code as it requires special handling
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/2a19c827-ecbc-4463-be98-cee966254ef1)   
 foreign keys and cascading deletes not supported
 
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/dc68b068-685a-4539-93f8-07c8b28ee7d6)
 
