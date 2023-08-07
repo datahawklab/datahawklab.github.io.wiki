@@ -278,6 +278,13 @@ latency
 operations per second
 more collections
 
+### Identify workloads
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/f9fc23ba-e3d7-4fa4-9413-c8383690b8fc)
+
+### qualify and quantify operations
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/0978880e-2a5b-4f05-8b81-b512d87f5811)
+
+
 
 
 
