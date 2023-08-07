@@ -421,5 +421,76 @@ Here we query orders than we do orders per customer
 
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/b3c2bf8c-bee5-4ab6-810f-fba0483a4865)
 
-![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/a584ea30-db2d-4bd2-b54d-aa72ea785882)
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/a584ea30-db2d-4bd2-b54d-aa72ea785882)   
+
+**Lab data attribute pattern   **
+
+The purpose of this lab is complete the Pattern Attribute file in the Pattern-Attribute editor tab and then to run thevalidate_m320 in the tab mongodb to ensure this is the correct solution for the lab. The lab covers theAttribute pattern and converting our existing schema to apply this pattern.
+
+User Story
+
+The museum we work at has grown from a local attraction to one that is seen as saving very popular items. For this reason, other museums in the World have started exchanging pieces of art with our museum. Our database was tracking if our pieces are on display and where they are in the museum. To track the pieces we started exchanging with other museum, we added an array called events, in which we created an entry for each date a piece was loaned and the museum it was loaned to.
+
+This schema has a problem where each time we start a exchange with a new museum, we must then add a new index. For example, when we started working with The Prado in Madrid, we added this index:
+{ "events.prado" : 1 }
+Please review the Problem Schema and the Problem Document editor tabs to help understand the old schema and how we need to change the schema to apply the pattern.
+
+Tasks
+
+To address this issue, you will need to change the schema to:
+
+use a single index on all event dates.
+transform the field that tracks the date when a piece was acquired, date_acquisition, so that it is also indexed with the values above.
+
+Problem schema   
+```
+{
+  "_id": "<objectId>",
+  "title": "<string>",
+  "artist": "<string>",
+  "date_acquisition": "<date>",
+  "location": "<string>",
+  "on_display": "<bool>",
+  "in_house": "<bool>",
+  "events": [{
+    "moma": "<date>",
+    "louvres": "<date>"
+  }]
+}
+```   
+
+Problem document   
+```
+{
+  "_id": ObjectId("5c5348f5be09bedd4f196f18"),
+  "title": "Cookies in the sky",
+  "artist": "Michelle Vinci",
+  "date_acquisition": ISODate("2017-12-25T00:00:00.000Z"),
+  "location": "Blue Room, 20A",
+  "on_display": false,
+  "in_house": false,
+  "events": [{
+    "moma": ISODate("2019-01-31T00:00:00.000Z"),
+    "louvres": ISODate("2020-01-01T00:00:00.000Z")
+  }]
+}
+```   
+
+Answer schema   
+```
+{
+  "_id": "<objectId>",
+  "title": "<string>",
+  "artist": "<string>",
+  "location": "<string>",
+  "on_display": "<bool>",
+  "in_house": "<bool>",
+  "events": [{
+    "k": "<string>",
+    "v": "<date>"
+  }]
+}
+```   
+
+
 
