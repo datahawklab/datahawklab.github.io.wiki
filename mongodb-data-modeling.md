@@ -14,6 +14,9 @@ a document is like a joined row
 * numbers
 * object id(primary key)
 
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/9b329e69-b368-49d6-859e-225bd9f77eb4)
+
+
 every doc requires _id field which is the primary key
 mongodb will auto add it, if its not included in the insert
 
