@@ -188,7 +188,7 @@ is very tunable, can be applied to sub documents only
 * May optionally contain a boolean named purchased
 * Must contain no further fields
 
-```json
+```
 db.createCollection("orders",
     {
         validator: {
