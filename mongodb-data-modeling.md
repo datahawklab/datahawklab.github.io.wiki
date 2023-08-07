@@ -18,6 +18,7 @@
 * keep indexes in RAM
 * solid state drives or hard disk
 * infrequently used data can use hard disks
+* **You either model for simplicity or performance**
 
 ### Mongodb datatypes
 **json datatypes**
