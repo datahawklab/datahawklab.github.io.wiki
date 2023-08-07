@@ -492,5 +492,18 @@ Answer schema
 }
 ```   
 
+**Subset pattern lab**   
+
+User Story
+
+You are the lead developer for an online organic recycled clothing store.
+
+Due to the growing number of environmentally-conscious consumers, our store's inventory has increased exponentially. We now also have an increasingly large pool of makers and suppliers.
+
+We recently found that our shopping app is getting slower due to the fact that the frequently-used documents can no longer all fit in RAM. This is happening largely due to having all product reviews, questions, and specs stored in the same document, which grows in size as reviews and ratings keep coming in.
+
+To resolve this issue, we want to reduce the amount of data immediately available to the user in the app and only load additional data when the user asks for it.   
+
+
 
 
