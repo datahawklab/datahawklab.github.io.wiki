@@ -14,10 +14,10 @@ json datatypes:
 * boolean
 * null
 
-bson datatypes
-dates
-numbers
-object id(primary key)
+**bson datatypes**
+* dates
+* numbers
+* object id(primary key)
 
 every doc requires _id field which is the primary key
 mongodb will auto add it, if its not included in the insert
@@ -32,6 +32,10 @@ optional validatin
 _id is a required field in every MongoDB document, but it's not a data type. If an inserted document does not include an _id field, MongoDB will automatically create the _id field and populate it with a value of type ObjectId.
 
 
+Mongodb to RDBMS translation:
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/d1e07104-e064-480f-bc36-a97a0d38d251)
+
+
 **Mongo db data relationaships:**
 data that is accessed together should be stored together 
 
@@ -43,7 +47,7 @@ data that is accessed together should be stored together
 * Embedding
 * Referencing
 
-one to many:
+**one to many:**
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/fdfd5320-5382-4314-8125-b9639bab2fea)
 
 Embedding and Referencing example:
