@@ -245,7 +245,11 @@ Using the $merge stage, outputs from aggregation pipeline queries can now be mer
 
 ## Data modeling for Mongodb
 1. document how you use your data
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/4f36c3da-4e9f-4b77-960b-28a296f5c715)
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/da0ed415-257c-4a21-b5d6-6668ebbb99d2)
 2. document relationships
+
+
 3. apply design patterns
 
 
