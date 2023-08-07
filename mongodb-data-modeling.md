@@ -284,6 +284,7 @@ more collections
 ### qualify and quantify operations
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/0978880e-2a5b-4f05-8b81-b512d87f5811)
 
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/9b1069d9-a966-4a73-89ff-ed5fa084ff7d)
 
 
 
