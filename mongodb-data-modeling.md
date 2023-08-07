@@ -5,6 +5,20 @@
 * by default, documents in a collection dont have to have the same schema
 * by default, fields in a document dont have to have the same data type
 
+### Mongodb anti patterns   
+* massive arrays
+* massive number of collections
+* bloated documents
+* unnecessary indexes
+* queries without indexes
+* data that is accessed together but stored in different collections    
+
+### Mongodb patterns
+* keep frequently documents in RAM
+* keep indexes in RAM
+* solid state drives or hard disk
+* infrequently used data can use hard disks
+
 ### Mongodb datatypes
 **json datatypes**
 * string
