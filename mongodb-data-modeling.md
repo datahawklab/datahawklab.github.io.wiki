@@ -328,3 +328,7 @@ here when i delete or update a store, no need to handle the zip codes since they
 **Join operations like SQL joins with $ operator **  
 
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/5ee1a32a-0071-4b98-8a87-f10db88a0afb)
+
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/dcbf6e2b-8f88-45b8-a846-b912d2b740f8)
+
+
