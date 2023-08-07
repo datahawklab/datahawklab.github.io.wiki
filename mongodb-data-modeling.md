@@ -1,5 +1,7 @@
-documents displayed in json but stored as bson
-a document is like a joined row 
+### Mongodb document fundamentals
+* documents displayed in json but stored as bson
+* a document is like a joined row 
+* Documents are like a map or an associative array
 
 ### Mongodb datatypes
 **json datatypes**
@@ -222,6 +224,6 @@ db.createCollection("orders",
 )
 ```
 
-**On-Demand Materialized Views**
+**On-Demand Materialized Views**   
 Using the $merge stage, outputs from aggregation pipeline queries can now be merged with existing stored result sets whenever you run the pipeline, enabling you to create materialized views that are refreshed on-demand. Rather than a full stop replacement of the existing collection’s content, you can increment and enrich views of your result sets as new data is processed by the aggregation pipeline. With MongoDB’s Materialized Views you have the flexibility to output results to sharded collections – enabling you to scale-out your views as data volumes grow. You can also write the output to collections in different databases further isolating operational and analytical workloads from one another. As the materialized views are stored in a regular MongoDB collection, you can apply indexes to each view, enabling you to optimize query access patterns, and run deeper analysis against them using MongoDB Charts, or the BI and Apache Spark connectors.
 
