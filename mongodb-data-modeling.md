@@ -342,3 +342,5 @@ here when i delete or update a store, no need to handle the zip codes since they
 ### One to Zillions    
 Document this relationship in the code as it requires special handling   
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/586ec814-81c8-4a29-b5be-ae55ab15ea33)
+
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/cb0af6ba-e5a3-4c7b-a182-a9d94049227b)
