@@ -408,3 +408,4 @@ Here we query orders than we do orders per customer
 
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/f903c7df-2cc9-41db-a726-a4c746675d61)
 
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/607b897e-33b4-4795-9629-b266042489d9)
