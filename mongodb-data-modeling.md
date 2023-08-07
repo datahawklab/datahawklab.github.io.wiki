@@ -81,6 +81,7 @@ data that is accessed together should be stored together
 * Embedding
 * Referencing
 
+
 Embedding and Referencing example:
 actor document (cast) is embedded within movie document
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/257c93a8-7198-4d0d-a638-0c493a773864)
@@ -97,10 +98,6 @@ document is relatively static
 
 The combined document size would exceed MongoDB’s
 16MB document limit
-
-**Referencing **
-Typically used when modeling many:many
-relationships
 
 ### Mongodb indexing
 
