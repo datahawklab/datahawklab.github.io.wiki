@@ -360,3 +360,10 @@ Document this relationship in the code as it requires special handling
 
 **ok to embed actors with movies as its unlikely to change so duplication ok**   
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/d95a0fc9-35d6-4460-9d7a-6aa72758c1da)
+
+
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/96bd5ed3-eed5-4c9e-9a50-9a6463e239f8)
+
+**how to maintain this sum? maybe data can be stale and some application process updates the gross sum**   
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/4c78fea7-a010-4c90-9b08-9601333b5cbc)
+
