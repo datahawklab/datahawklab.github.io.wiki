@@ -355,4 +355,7 @@ Document this relationship in the code as it requires special handling
 
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/b5a7be52-aca0-4473-9cda-f897460dc740)
 
+embed address with orders as the shipping address does not changed for shipped and delivered orders
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/cb381198-6ffe-4db3-857e-96545261bead)
+
 
