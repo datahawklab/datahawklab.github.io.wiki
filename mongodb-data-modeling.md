@@ -179,3 +179,46 @@ add validation to embedded sub documents which would act like foreign keys in a 
 
 is very tunable, can be applied to sub documents only 
 
+**Example json schema validation:**
+
+* Each document must contain a field named lineItems
+* The document may optionally contain other fields
+* lineItems must be an array where each element:
+* Must contain a title (string), price (number no smallerthan 0)
+* May optionally contain a boolean named purchased
+* Must contain no further fields
+
+```json
+db.createCollection("orders",
+    {
+        validator: {
+            $jsonSchema: {
+                properties: {
+                    lineItems: {
+                        type: "array",
+                        items: {
+                            properties: {
+                                title: {
+                                    type: "string"
+                                },
+                                price: {
+                                    type: "number",
+                                    minimum: 0.0
+                                },
+                                purchased: { type: "boolean" }
+                            },
+                            required: [
+                                "_id",
+                                "title",
+                                "price"
+                            ],
+                            additionalProperties: false
+                        }
+                    }
+                },
+                required: ["lineItems"]
+            }
+        }
+    }
+)
+```
