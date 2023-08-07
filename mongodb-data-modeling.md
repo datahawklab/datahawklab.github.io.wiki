@@ -1,3 +1,28 @@
+documents displayed in json but stored as bson
+
+### Mongodb datatypes
+**json datatypes**
+* string
+* object
+* array
+* boolean
+* null
+
+**bson datatypes**
+* dates
+* numbers
+* object id(primary key)
+
+every doc requires _id field which is the primary key
+mongodb will auto add it, if its not included in the insert
+
+_id is a required field in every MongoDB document, but it's not a data type. If an inserted document does not include an _id field, MongoDB will automatically create the _id field and populate it with a value of type ObjectId.
+
+
+Mongodb to RDBMS translation:   
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/d1e07104-e064-480f-bc36-a97a0d38d251)
+
+
 **example relational data model:**
 
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/df433e94-98d6-4721-a72f-1c2ad3e8c3dc)
