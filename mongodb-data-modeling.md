@@ -286,6 +286,8 @@ more collections
 
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/9b1069d9-a966-4a73-89ff-ed5fa084ff7d)
 
+### Examples of types of data and their durability
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/253dc10c-76d6-476f-b246-7e747e99517e)
 
 
 
