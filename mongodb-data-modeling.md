@@ -139,4 +139,39 @@ within the database, which delivers similar functionality to
 the GROUP BY, JOIN, Materialized View, and related SQL
 features.
 
+**MongoDB Charts**
+MongoDB Charts is the quickest and easiest way create
+and share visualisations of your MongoDB data in real time,
+
+**Multi-Record ACID Transactional Model**
+Because documents can bring together related data that
+would otherwise be modelled across separate parent-child
+tables in a tabular schema, MongoDB’s atomic
+single-document operations provide transaction semantics
+that meet the data integrity needs of the majority of
+applications.
+
+MongoDB 4.0 added support for multi-document ACID
+transactions in the 4.0 release and extended them in 4.2
+with Distributed Transactions that operate across
+scaled-out, sharded clusters.
+
+**Consistency:**
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/7dca938b-e5ea-4dc0-af62-3a5ac98ed598)
+
+MongoDB handles the complexity
+of maintaining multiple copies of data via replication. Read
+and write operations are directed to the primary replica by
+default for strong consistency, but users can choose to
+read from secondary replicas for reduced network latency,
+especially when users are geographically dispersed, or for
+isolating operational and analytical workloads
+
+When reading data from any cluster member, users can
+tune MongoDB’s consistency model to match application
+requirements
+
+**Foreign Keys**
+
+add validation to embedded sub documents which would act like foreign keys in a relational model
 
