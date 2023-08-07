@@ -331,5 +331,6 @@ here when i delete or update a store, no need to handle the zip codes since they
 
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/74bfe143-1042-42d9-91eb-1c94a5244492)
 
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/f133dbff-25c5-4fc4-9f4a-6aa253a3f133)
 
 
