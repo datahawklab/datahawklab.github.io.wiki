@@ -384,4 +384,6 @@ Wildcard indexes in mongodb 4.2 may replace the need for indexes on the third se
 Note that wildcard indexes may remove the need to use the pattern below   
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/b86645c3-3285-47af-ba67-4ae6cf267a6b)
 
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/f744afed-37e1-4fdd-9a01-9026f5fdf550)
+
 
