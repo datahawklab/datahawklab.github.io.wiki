@@ -45,3 +45,22 @@ Modeling in Mongodb:
     "annualSpend": 1292815.75
 }
 ```
+
+**NOT candidates for Embedding:**
+
+A document is frequently read, but contains data that is
+rarely accessed. Embedding this data only increases the
+in-memory requirements
+
+One part of a document is frequently updated and
+constantly growing in size, while the remainder of the
+document is relatively static
+
+The combined document size would exceed MongoDB’s
+16MB document limit
+
+**Referencing **
+ypically used when modeling many:many
+relationships
+
+
