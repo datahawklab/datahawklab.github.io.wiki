@@ -399,8 +399,9 @@ What if i wanted to know the releases between two dates?
 **Extended reference pattern**   
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/d9d3f33c-0c3a-40fc-9f41-f28427223550)
 
-![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/122d8033-8b52-4737-a944-b7ea49aa3445)
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/122d8033-8b52-4737-a944-b7ea49aa3445)   
 
+Here we query orders than we do orders per customer   
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/40f5dc7d-652f-4c13-b1da-c059398d3130)
 
 
