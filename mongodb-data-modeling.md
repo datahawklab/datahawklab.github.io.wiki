@@ -244,9 +244,9 @@ db.createCollection("orders",
 Using the $merge stage, outputs from aggregation pipeline queries can now be merged with existing stored result sets whenever you run the pipeline, enabling you to create materialized views that are refreshed on-demand. Rather than a full stop replacement of the existing collection’s content, you can increment and enrich views of your result sets as new data is processed by the aggregation pipeline. With MongoDB’s Materialized Views you have the flexibility to output results to sharded collections – enabling you to scale-out your views as data volumes grow. You can also write the output to collections in different databases further isolating operational and analytical workloads from one another. As the materialized views are stored in a regular MongoDB collection, you can apply indexes to each view, enabling you to optimize query access patterns, and run deeper analysis against them using MongoDB Charts, or the BI and Apache Spark connectors.
 
 ## Data modeling for Mongodb
-1. document how you use your data
+1. document how you use your data   
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/4f36c3da-4e9f-4b77-960b-28a296f5c715)
-![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/da0ed415-257c-4a21-b5d6-6668ebbb99d2)
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/da0ed415-257c-4a21-b5d6-6668ebbb99d2)   
 2. document relationships
 
 
