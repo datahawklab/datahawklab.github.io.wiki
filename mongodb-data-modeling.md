@@ -378,5 +378,9 @@ foreign keys and cascading deletes not supported
 
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/5d02fc9e-dac2-47f9-8648-4acb69bbf574)
 
+Wildcard indexes in mongodb 4.2 may replace the need for indexes on the third section. 
+
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/7a6a4e57-7d65-4f6a-812f-682c755d070c)
+
 
 
