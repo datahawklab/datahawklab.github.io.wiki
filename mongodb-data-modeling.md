@@ -175,3 +175,7 @@ requirements
 
 add validation to embedded sub documents which would act like foreign keys in a relational model
 
+**mongodb schema validation**
+
+is very tunable, can be applied to sub documents only 
+
