@@ -71,6 +71,20 @@ _id is a required field in every MongoDB document, but it's not a data type. If 
 }
 ```
 
+### Mongo db data relationaships
+data that is accessed together should be stored together 
+* one-to-one
+* one-to-many
+* Many-to-many
+
+**Ways to model relationships**
+* Embedding
+* Referencing
+
+Embedding and Referencing example:
+actor document (cast) is embedded within movie document
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/257c93a8-7198-4d0d-a638-0c493a773864)
+
 **NOT candidates for Embedding:**
 
 A document is frequently read, but contains data that is
