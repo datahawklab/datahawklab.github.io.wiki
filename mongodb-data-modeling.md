@@ -313,6 +313,8 @@ embed on the side of the most queried collection
 **One to many using references   **
 * array of references
 * cascade deletes must be handled by application   
+* use referencing when the associated documents are not always needed with the most queried documents
+
 
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/fb1cf213-caba-4536-97b3-a052714f85ed)
 
@@ -320,4 +322,6 @@ embed on the side of the most queried collection
 
 here when i delete or update a store, no need to handle the zip codes since they're kept in the zips collection   
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/0a8deea3-6403-43f1-ac0a-fc14ea083df3)
+
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/445800b7-f1f9-4784-9d89-64ebba02fc0e)
 
