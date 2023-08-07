@@ -60,7 +60,83 @@ The combined document size would exceed MongoDB’s
 16MB document limit
 
 **Referencing **
-ypically used when modeling many:many
+Typically used when modeling many:many
 relationships
+
+**indexing**
+
+By default, MongoDB creates an index on the document’s _id primary key field
+All user-defined indexes are secondary indexes. Indexes
+can be created on any part of the JSON document –
+including inside sub-documents and array elements
+
+Index types:
+* unique
+* compound
+* array
+
+TTL Indexes. 
+In some cases data should expire
+automatically. Time to Live (TTL) indexes allow the user
+to specify a period of time after which the database will
+automatically delete the data. A common use of TTL
+indexes is applications that maintain a rolling window of
+history (e.g., most recent 100 days) for user actions
+such as clickstreams
+
+• Wildcard Indexes. 
+For workloads with many ad-hoc
+query patterns or that handle highly polymorphic
+document structures, wildcard indexes give you a lot of
+extra flexibility. You can define a filter that automatically
+indexes all matching fields, subdocuments, and arrays in
+a collection. As with any index, they also need to be
+stored and maintained, so will add overhead to the
+database. If your application’s query patterns are known
+in advance, then you should use more selective indexes
+on the specific fields accessed by the queries
+
+Partial Indexes. 
+Partial Indexes can be viewed as a
+more flexible evolution of Sparse Indexes, where the
+DBA can specify an expression that will be checked to
+determine whether a document should be included in a
+particular index. e.g. for an "orders" collection, an index
+on state and delivery company might only be needed for
+active orders and so the index could be made
+conditional on {orderState: "active"} – thereby
+reducing the impact to memory, storage, and write
+performance while still optimizing searches over the
+active orders.
+
+Hash Indexes. 
+Hash indexes compute a hash of the
+value of a field and index the hashed value. The primary
+use of this index is to enable hash-based sharding, a
+simple and uniform distribution of documents across
+
+Text Search Indexes. 
+MongoDB provides a specialized
+index for text search that uses advanced,
+language-specific linguistic rules for stemming,
+tokenization and stop words
+shards
+
+Optimizing Performance
+* MongoDB’s explain() method
+* MongoDB Compass GUI
+* Mongodb query profiler
+* mongodb ops manager
+MongoDB Atlas and Ops Manager eliminates this effort
+with the Performance Advisor which monitors queries that
+took more than 100ms to execute, and automatically
+suggests new indexes to improve performance.
+
+
+# MongoDB Aggregation Pipeline
+MongoDB provides the Aggregation Pipeline natively
+within the database, which delivers similar functionality to
+the GROUP BY, JOIN, Materialized View, and related SQL
+features.
 
 
