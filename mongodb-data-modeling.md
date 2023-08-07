@@ -351,3 +351,8 @@ Document this relationship in the code as it requires special handling
 
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/6d6c0171-ba7f-4de3-919f-a92a128f08fb)
 
+# Mongodb Patterns   
+
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/b5a7be52-aca0-4473-9cda-f897460dc740)
+
+
