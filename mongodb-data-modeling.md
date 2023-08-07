@@ -300,4 +300,11 @@ embed as children should be small amount
 a twitter user and his/er followers
 reference as a user may have millions of followers
 
+Better entity diagram:
+* movie has between 1 and 1000 actors
+* has 2 sets of financials
+* has between 0 and 100 reviews
+* with 30 reviews being the norm   
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/9b7361ba-29a8-48f1-be3e-2f44a441474c)
+
 
