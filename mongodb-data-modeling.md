@@ -389,3 +389,5 @@ Note that wildcard indexes may remove the need to use the pattern below
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/e3e07ca6-bea7-4892-a3db-b6a6204379ff)   
 What if i wanted to know the releases between two dates?   
 
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/f43df024-ad03-42ac-b82f-e377aac9205c)   
+
