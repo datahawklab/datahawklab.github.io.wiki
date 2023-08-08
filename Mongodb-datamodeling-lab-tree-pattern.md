@@ -1,101 +1,9 @@
-Problem:
+## Problem:
 In this lab, you will be selecting a variant of the Tree Pattern to improve the performance of a common set of operations for a given application.
 
 
 
-Scenario:
-Given your expertise in schema design, you have been called in to help improve the performance of a human resources management application called Success Factions.
-
-This application needs to be able to map a corporate reporting structure, an organization chart, like the one this diagram represents:
-![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/88d98144-3bcf-4a11-b50b-303f54658fb0)
-
-Success Factions was originally designed by only taking into account the information of a single individual's data in the organization chart. Therefore, documents in the employees collection, where this data is stored, has the following schema:
-```
-{
-  "_id": "<objectId>",
-  "name": "<string>",
-  "role": "<string>",
-  "department": {
-    "name": "<string>",
-    "id": "<objectId>"
-  }
-}
-```   
-Task:
-
-You have been tasked to improve the schema design of the employees collection to better support the following set of operations:
-
-* Issue one database request to find the direct manager of a given employee.
-* Collect all direct reports of an employee with one single and efficient query.
-* Issue one update operation to change the reporting structure of an employee.
-Which of the following document notation examples and tree patterns implement all of these pieces of functionality?
-
-Parent References
-```
-{
-  "_id": "<objectId>",
-  "name": "<string>",
-  "role": "<string>",
-  "department": {
-    "name": "<string>",
-    "id": "<objectId>"
-  },
-  "reports_to": {
-    "id": "<objectId>",
-    "name": "<string>"
-  }
-}
-```   
-Materialized Paths
-
-{
-  "_id": "<objectId>",
-  "name": "<string>",
-  "role": "<string>",
-  "department": {
-    "name": "<string>",
-    "id": "<objectId>"
-  },
-  "reports_to": "<string>/<string>/<string>"
-}
-Child References   
-```
-{
-  "_id": "<objectId>",
-  "name": "<string>",
-  "role": "<string>",
-  "department": {
-    "name": "<string>",
-    "id": "<objectId>"
-  },
-  "reports": [
-    { "id": "<objectId>", "name": "<string>" }
-  ]
-}
-```   
-Array of Ancestors
-```
-{
-  "_id": "<objectId>",
-  "name": "<string>",
-  "role": "<string>",
-  "department": {
-    "name": "<string>",
-    "id": "<objectId>"
-  },
-  "reports_to": [
-    { "id": "<objectId>", "name": "<string>" }
-  ]
-}
-```
-
-
-Problem:
-In this lab, you will be selecting a variant of the Tree Pattern to improve the performance of a common set of operations for a given application.
-
-
-
-Scenario:
+## Scenario:
 Given your expertise in schema design, you have been called in to help improve the performance of a human resources management application called Success Factions.
 
 This application needs to be able to map a corporate reporting structure, an organization chart, like the one this diagram represents:
@@ -103,7 +11,7 @@ This application needs to be able to map a corporate reporting structure, an org
 https://university-courses.s3.amazonaws.com/M320/mongomart_org_chart.png
 
 Success Factions was originally designed by only taking into account the information of a single individual's data in the organization chart. Therefore, documents in the employees collection, where this data is stored, has the following schema:
-
+```
 {
   "_id": "<objectId>",
   "name": "<string>",
@@ -113,6 +21,7 @@ Success Factions was originally designed by only taking into account the informa
     "id": "<objectId>"
   }
 }
+```
 Task:
 
 You have been tasked to improve the schema design of the employees collection to better support the following set of operations:
@@ -125,7 +34,7 @@ Which of the following document notation examples and tree patterns implement al
 
 
 Parent References
-
+```
 {
   "_id": "<objectId>",
   "name": "<string>",
@@ -187,7 +96,7 @@ Array of Ancestors
 ANSWER:
 ## Correct Option:
 
-Parent References
+**Parent References**
 ```
 {
   "_id": "<objectId>",
@@ -214,9 +123,9 @@ Using as an example "Jon Yullin" and his manager "Stuart Spencer", we would get 
   },
   "reports_to": { "id": ObjectId("123414123") , "name": "Stuart Spencer" },
 }
-`
+```
 One single database request to find the direct manager of a given employee
-
+```
 > db.employees.find({"name": "Jon Yullin"})
 {
   "_id": ObjectId("123414123"),
