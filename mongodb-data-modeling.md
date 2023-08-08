@@ -690,7 +690,15 @@ Answer schema
   }],
   "stock_amount": "<int>"
 }
-```
+```   
+
+**Mathematical Operations**   
+
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/301da55e-a37a-4b3c-8f99-70386fabd3c3)
+
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/4c6125b3-d091-4894-a743-36c045f7e826)   
+This isnt a great solution for write bounded applications
+
 
 
 
