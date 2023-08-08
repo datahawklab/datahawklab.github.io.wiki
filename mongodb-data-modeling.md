@@ -740,5 +740,12 @@ attribute pattern with scheam version
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/a11eb288-262a-4d9d-a80f-0d1f6ac1fa1f)
 
 ***polymorphic pattern***   
+when you merge different systems into one view
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/ebf023c5-9122-4539-a3fa-9a85c6bd84f7)
+
+**other patterns**   
+* approximation patterns
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/91d74553-c567-4ac5-9203-9c17e053cf82)
+
 
 
