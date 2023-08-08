@@ -1,4 +1,4 @@
-User Story
+## User Story
 
 Our city is going green, and we're reassessing our power plant. A lot of residents are switching to solar panels for their source of electricity and the power plant needs to be both ecologically friendly and flexible in its distribution of electricity throughout the city. A number of residents are installing solar panels on their homes and selling the excess energy back to the power plant.
 
