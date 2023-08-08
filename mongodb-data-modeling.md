@@ -717,6 +717,13 @@ in IOT scenarios
 
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/dc565811-7b4a-4031-ad98-c0774fbba56c)
 
+**Schema Versioning pattern**   
+attribute pattern with scheam version   
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/82911708-3bc1-4182-a6f3-44dd10b0fa40)
+
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/e6481ec3-df31-4861-8a28-7650628b21c1)
+
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/6edb8567-2da3-46df-bff8-75e5c90092d6)
 
 
 
