@@ -699,6 +699,17 @@ Answer schema
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/4c6125b3-d091-4894-a743-36c045f7e826)   
 This isnt a great solution for write bounded applications
 
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/a06d581f-7442-4cf2-aae9-e2e1269c8731)
+
+**Bucket pattern**
+in IOT scenarios
+
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/6d854017-3e42-442c-ad8e-c418e7856d61)
+
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/022447a1-1111-4aae-a6e7-eb4bb9d1092e)
+
+
+
 
 
 
