@@ -1,4 +1,3 @@
-# Bucket pattern  
 Scenario:
 You've been called in to help improve the performance profile of an application that provides a dashboard and reporting information of cell tower quality service metrics.
 
