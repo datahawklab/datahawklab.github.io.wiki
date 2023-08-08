@@ -736,7 +736,9 @@ attribute pattern with scheam version
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/12f9fc8c-fa9f-48bf-9f7d-5cb52d25cd61)
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/311f4546-cff5-45a2-8795-5201c1914c83)
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/78e86de4-378d-4d26-b89f-c81ed12f9187)
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/b10b459d-cc45-47b2-b369-58ee1cc0389c)
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/a11eb288-262a-4d9d-a80f-0d1f6ac1fa1f)
 
-
+***polymorphic pattern***   
 
 
