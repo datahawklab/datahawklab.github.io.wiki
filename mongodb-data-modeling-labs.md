@@ -82,7 +82,7 @@ You've been called in to help improve the performance profile of an application 
 This application collects a set of metric information sent directly from cell towers.
 
 Each cell tower emits a message similar to the following, in 1 minute intervals:
-
+```
 {
   "date": "2019-05-01T17:23:43.042Z",
   "celltower_id": "BBA87930-4A72-4D77-B238-2BA5899C9BEC",
@@ -95,6 +95,7 @@ Each cell tower emits a message similar to the following, in 1 minute intervals:
   "data_in_gb": 142,
   "data_out_gb": 481
 }
+```
 The information sent in each message corresponds to:
 
 the current longitude and latitude of the cell tower - coordinates
@@ -136,7 +137,7 @@ db.measurements.find({"cell_tower.id": "BBA87930-4A72-4D77-B238-2BA5899C9BEC"})
   "data_in_gb": 142,
   "data_out_gb": 481
 }
-...
+```
 This implementation is expected to fill out the database servers disk space in one month and there is no budget left for hardware improvements in the next 12 months.
 
 The current implementation is unable to produce the reports within the required 100ms.
@@ -154,7 +155,7 @@ Using your pattern knowledge, consider the following three choices for the imple
 A:
 
 One document per hour:
-
+```
 {
   "_id": ObjectId("5cd3587395f8fbc3fab3092e"),
   "date": ISODate("2019-05-01T17:00:00.000Z"),
@@ -204,10 +205,11 @@ One document per hour:
     "sum": 3020
   }
 }
+```
 B:
 
 One document per day per metric:
-
+```
 {
   "_id": ObjectId("5cd3587395f8fbc3fab30934"),
   "date": ISODate("2019-05-01"),
@@ -265,10 +267,11 @@ One document per day per metric:
   },
   "sum": 3020
 }
+```
 C:
 
 One document per day:
-
+```
 {
   "_id": ObjectId("5cd3587395f8fbc3fab3092e"),
   "date": ISODate("2019-05-01"),
@@ -302,6 +305,7 @@ One document per day:
     "23": 0,
   }
 }
+```
 Which of the above solutions provide a valid approach for solving the problems experienced by the application?
 
 
