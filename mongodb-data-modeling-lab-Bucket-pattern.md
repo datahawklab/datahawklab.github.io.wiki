@@ -20,21 +20,19 @@ Each cell tower emits a message similar to the following, in 1 minute intervals:
 }
 ```
 The information sent in each message corresponds to:
-
-the current longitude and latitude of the cell tower - coordinates
-a unique identifier of the cell tower - celltower_id
-the date of the measurement - date
-the following accumulated counters, accumulated since last reboot:
-the number of established cell phone calls - established_calls
-the number of dropped cell phone calls - dropped_calls
-the amount of inbound data traffic - data_in_gb
-the amount of outbound data traffic - data_out_gb
-This system needs to support the following operational requirements:
-
-Be capable of storing measurements for at least 500 cell towers
-Be able to produce cell tower cumulative reports on one or all four of the accumulated counters, with the following specifications:
-Each of these reports consists of a plotted graph of the last 24 hours for each metric, with a granularity of 5 minutes
-The 95 percentile request latency expected for this report is 100ms
+* the current longitude and latitude of the cell tower - coordinates
+* a unique identifier of the cell tower - celltower_id
+* the date of the measurement - date
+* the following accumulated counters, accumulated since last reboot:
+* the number of established cell phone calls - established_calls
+* the number of dropped cell phone calls - dropped_calls
+* the amount of inbound data traffic - data_in_gb
+* the amount of outbound data traffic - data_out_gb
+* This system needs to support the following operational requirements:
+  * Be capable of storing measurements for at least 500 cell towers
+  * Be able to produce cell tower cumulative reports on one or all four of the accumulated counters, with the following specifications:
+    * Each of these reports consists of a plotted graph of the last 24 hours for each metric, with a granularity of 5 minutes
+    * The 95 percentile request latency expected for this report is 100ms
 
 
 Current Implementation:
