@@ -708,6 +708,14 @@ in IOT scenarios
 
 ![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/022447a1-1111-4aae-a6e7-eb4bb9d1092e)
 
+**Modeling column oriented data**   
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/b30afcc9-972b-445b-a53a-ce7f22e85fbc)
+
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/e8548e2d-460a-4f3e-841a-1f48576d920a)
+
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/df4b20aa-59cb-4b9d-8c92-95d48165e4fc)
+
+![image](https://github.com/datahawklab/datahawklab.github.io/assets/91769455/dc565811-7b4a-4031-ad98-c0774fbba56c)
 
 
 
