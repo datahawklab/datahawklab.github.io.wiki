@@ -65,7 +65,7 @@ if __name__ == '__main__':
 
 
 
-
+```yaml
   spec:
         serviceAccountName: ${SERVICE_ACCOUNT}
         containers:
@@ -116,3 +116,4 @@ oc login -u user https://ocp.lab.example.com/
 ./cmdlineclient.py
 ProjectA
 ProjectB
+```
