@@ -1,3 +1,4 @@
+```python
 import argparse
 
 def minus_one(x):
@@ -62,10 +63,10 @@ def main():
 
 if __name__ == '__main__':
   main()
+```
 
 
-
-```yaml
+```bash
   spec:
         serviceAccountName: ${SERVICE_ACCOUNT}
         containers:
