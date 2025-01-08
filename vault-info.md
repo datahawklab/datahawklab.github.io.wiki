@@ -24,8 +24,8 @@ get_vault_token() {
         echo "Failed to retrieve token from response"
         return 1
     fi
-}```
-
+}
+```
 
 ```
 VAULT_ADDR="http://127.0.0.1:8200"
