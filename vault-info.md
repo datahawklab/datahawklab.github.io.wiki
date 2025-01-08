@@ -1,14 +1,14 @@
 ```
 get_vault_token() {
-    local VAULT_ADDR=$1        # Vault server URL (e.g., http://127.0.0.1:8200)
-    local LOGIN_PATH=$2        # Login endpoint (e.g., /v1/auth/userpass/login/<username>)
-    local PAYLOAD=$3           # JSON payload for login (e.g., '{"password": "mypassword"}')
+    local BASE_URL=$1          # Vault server URL (e.g., http://127.0.0.1:8200)
+    local LOGIN_PATH=$2        # Login endpoint (e.g., /v1/auth/approle/login)
+    local PAYLOAD=$3           # JSON payload for login
 
     # Make a POST request to the Vault login endpoint
-    local RESPONSE=$(curl -s --request POST \
-        --header "Content-Type: application/json" \
-        --data "$PAYLOAD" \
-        "$VAULT_ADDR$LOGIN_PATH")
+    local RESPONSE=$(curl -s -X POST \
+        -H "Content-Type: application/json" \
+        -d "$PAYLOAD" \
+        "$BASE_URL$LOGIN_PATH")
 
     # Check if the response contains an error
     if echo "$RESPONSE" | grep -q '"errors"'; then
